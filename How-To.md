@@ -17,3 +17,8 @@ Hier kannst du z. B. Vertices, Edges und Faces manuell anpassen.
 > Zusätzliche Tipps:
 * Transformationen anwenden: Vor dem Verbinden ist es sinnvoll, Transformationen (z. B. Skalierung, Position) auf alle Objekte anzuwenden. Drücke Ctrl + A → "All Transforms", um sicherzustellen, dass die Ausrichtung der Objekte konsistent bleibt.
 * Separate wieder trennen: Falls du Teile eines Objekts später wieder trennen möchtest, kannst du im Bearbeitungsmodus die gewünschten Teile auswählen und mit P → Selection wieder separieren.
+
+
+## How to change the color & material of a duplicate object in Blender
+![image](https://github.com/user-attachments/assets/0495ae01-a356-40be-8fd9-f994b853971b)
+
